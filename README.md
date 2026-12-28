@@ -8,8 +8,17 @@ Cilj projekta je treniranje i evaluacija **regresionih modela** koji **predviđa
 
 Projekat obuhvata sledeće faze:
 
-1. **Upoznavanje sa podacima i priprema podataka**
-2. **Eksplorativna analiza podataka (EDA)**
+1. **Definisanje problema i pregled podataka**
+2. **Čišćenje podataka** – ujednačavanje zapisa, pretvaranje tipova, uklanjanje duplikata
+3. **Podela na trening i test skup** (80 : 20)
+4. **Eksplorativna analiza podataka (EDA)** na trening skupu
+5. **Priprema podataka** – uklanjanje grešaka u ceni, popunjavanje nedostajućih vrednosti, kodiranje i skaliranje kroz `Pipeline`
+6. **Poređenje modela** unakrsnom validacijom i podešavanje hiperparametara
+7. **Stacking ansambl**
+8. **Redukcija dimenzionalnosti** – selekcija atributa, PCA i LASSO
+9. **Završna evaluacija** na test skupu i statistička značajnost (paired bootstrap)
+10. **Interpretacija modela** (permutaciona važnost, SHAP), analiza grešaka i diskusija
+
 
 ## Tip problema
 
@@ -18,6 +27,14 @@ Regresija (predviđanje numeričke vrednosti – cene nekretnine).
 ## Skup podataka
 
 [ Egypt Houses Price – Kaggle](https://www.kaggle.com/datasets/mohammedaltet/egypt-houses-price/data)
+
+## Modeli
+ 
+- **Referentni model:** medijana cene iz trening skupa
+- **Linearni model:** Ridge
+- **Bagging:** Random Forest, Extra Trees
+- **Boosting:** Gradient Boosting, HistGradientBoosting, AdaBoost
+- **Stacking:** Random Forest i HistGradientBoosting kao osnovni modeli, Ridge kao metamodel
 
 ## Struktura repozitorijuma
 
