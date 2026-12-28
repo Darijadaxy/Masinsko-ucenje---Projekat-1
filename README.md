@@ -18,7 +18,7 @@ Projekat obuhvata sledeće faze:
 8. **Redukcija dimenzionalnosti** – selekcija atributa, PCA i LASSO
 9. **Završna evaluacija** na test skupu i statistička značajnost (paired bootstrap)
 10. **Interpretacija modela** (permutaciona važnost, SHAP), analiza grešaka i diskusija
-
+11. **Zaključak** – najvažniji rezultati, izbor konačnog modela i ograničenja
 
 ## Tip problema
 
@@ -58,25 +58,25 @@ Projekat je pokretan sa *Python 3.12* i sledećim bibliotekama:
 
 1. U glavnom folderu projekta napraviti virtuelno okruženje:
 
-   bash
+   ```bash
    python -m venv .venv
-   
+   ```
 
 2. Aktivirati ga:
 
-   bash
+   ```bash
    # Linux / macOS
    source .venv/bin/activate
 
    # Windows
    .venv\Scripts\activate
-   
+   ```
 
 3. Instalirati biblioteke:
 
-   bash
+   ```bash
    python -m pip install numpy pandas matplotlib scikit-learn shap jupyter
-   
+   ```
 
 4. Otvoriti notebooks/egypt_real_estate_price_prediction.ipynb i za kernel izabrati .venv.
 5. Pokrenuti sve ćelije redom (*Run All*).
